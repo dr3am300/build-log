@@ -16,7 +16,7 @@ I build a app to log my journey through school and my whole career.
 
 **Stuck on / to do / to buy**
 
-nothing now but I know I well need improvements.
+Nothing now but I know I will need improvements.
 
 **Plan for next week**
 
