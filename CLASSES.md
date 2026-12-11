@@ -6,7 +6,7 @@ Every semester and class, with the topics I've covered.
 
 ### CS 110 Intro to Computer Science
 
-**Status:** Completed
+**Status:** In progress
 
 
 ### CT 100 Critical Thinking
