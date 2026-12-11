@@ -9,3 +9,8 @@ Every semester and class, with the topics I've covered.
 **Status:** In progress
 
 
+### CT 100 Critical Thinking
+
+**Status:** In progress
+
+
