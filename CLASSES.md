@@ -16,6 +16,6 @@ Every semester and class, with the topics I've covered.
 
 ### MA 90 Basic Math Studies
 
-**Status:** Completed
+**Status:** In progress
 
 
